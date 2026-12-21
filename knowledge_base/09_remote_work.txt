@@ -1,0 +1,15 @@
+Title: Remote Work IT Policy
+Updated: 2026-08-20
+Topic: remote work
+
+Section: Devices and remote access
+Intent: policy
+
+Use a managed device, approved VPN for internal systems, and MFA. Company work on shared public computers is prohibited. Lock the screen when away.
+Next step: Contact the service desk if you need help with remote access.
+
+Section: Lost work device
+Topic: security incident
+Intent: security
+
+Report a lost work device immediately to the service desk and security team.

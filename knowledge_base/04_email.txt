@@ -1,0 +1,21 @@
+Title: Email Setup and Troubleshooting
+Updated: 2026-10-03
+Topic: email
+
+Section: Add your work email account
+Intent: setup
+
+Open the approved company email app and add your work account. Use the company single sign-on login page and complete MFA.
+Next step: If email does not sync, check internet access and restart the app.
+
+Section: Email does not sync
+Intent: failure
+
+Check internet access and restart the email app.
+Next step: If email still does not sync, check service status with the service desk.
+
+Section: Confidential email policy
+Intent: policy
+
+Keep confidential documents in approved company email. The policy prohibits sending them to personal email accounts.
+Next step: Contact the service desk if you need help accessing your work email.

@@ -1,0 +1,15 @@
+Title: New Laptop Setup
+Updated: 2026-10-10
+Topic: laptop
+
+Section: Set up a company laptop
+Intent: setup
+
+Connect to the internet and sign in to your work account. Allow device management enrollment, install required apps from the managed software catalog, and restart when prompted. Enable screen lock.
+Next step: Contact the service desk if device enrollment fails.
+
+Section: Device enrollment fails
+Intent: failure
+
+Contact the service desk if your company laptop cannot complete device management enrollment.
+Next step: Keep the device connected and use the managed software catalog for approved applications.

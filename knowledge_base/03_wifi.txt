@@ -1,0 +1,21 @@
+Title: Office Wi-Fi Troubleshooting
+Updated: 2026-09-01
+Topic: wifi
+
+Section: Join the office network
+Intent: setup
+
+Connect to **Engineering-Staff** using your company account.
+Next step: If it fails, toggle Wi-Fi off and on, forget and rejoin the network, and check the device clock.
+
+Section: Wi-Fi connection or authentication fails
+Intent: failure
+
+Toggle Wi-Fi off and on, forget and rejoin **Engineering-Staff**, and check the device clock.
+Next step: Contact the service desk if authentication still fails.
+
+Section: Guest network policy
+Intent: policy
+
+Keep confidential company resources off the guest Wi-Fi network.
+Next step: Use the Engineering-Staff network for company resources.

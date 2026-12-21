@@ -1,0 +1,10 @@
+Title: Legacy VPN Guide
+Updated: 2025-01-10
+Topic: vpn
+
+Section: Superseded VPN profile
+Intent: setup
+Conflict: vpn-profile=Engineering-Old
+
+The old VPN profile was **Engineering-Old**. Remote VPN Setup dated 2026-10-15 supersedes this guide. Use the old profile only if the service desk explicitly directs you to it.
+Next step: Follow the current Remote VPN Setup guide.

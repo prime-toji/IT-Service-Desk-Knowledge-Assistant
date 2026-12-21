@@ -1,0 +1,9 @@
+Title: Multi-Factor Authentication Help
+Updated: 2026-11-01
+Topic: mfa
+
+Section: MFA prompt missing or not working
+Intent: failure
+
+Check that your phone has internet access, authenticator notifications are enabled, and the phone sets its time automatically. Ignore unexpected prompts. Keep your MFA codes private.
+Next step: If you lost your phone or MFA still fails, contact the service desk for identity verification and MFA re-enrollment.

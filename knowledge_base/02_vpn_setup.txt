@@ -1,0 +1,16 @@
+Title: Remote VPN Setup
+Updated: 2026-10-15
+Topic: vpn
+
+Section: Connect from home
+Intent: setup
+Conflict: vpn-profile=Engineering-Remote
+
+Install the company-approved VPN client from the managed software catalog. Choose the **Engineering-Remote** profile, sign in with your company account, and approve the MFA prompt you initiated.
+Next step: If the connection fails, check your internet connection, restart the VPN client, and retry once.
+
+Section: VPN connection fails
+Intent: failure
+
+Check that your internet connection works. Restart the VPN client and retry once. Keep your firewall and antivirus enabled.
+Next step: If the VPN still fails, contact the service desk.

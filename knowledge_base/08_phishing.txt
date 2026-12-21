@@ -1,0 +1,9 @@
+Title: Phishing and Suspicious Email Security Policy
+Updated: 2026-11-15
+Topic: phishing
+
+Section: Suspicious email or clicked link
+Intent: security
+
+Leave suspicious links and attachments unopened, and avoid replying or forwarding the email. Use the **Report Phishing** button and contact the security team. If you already clicked or entered credentials, call the security hotline immediately. Disconnect only if security instructs you.
+Next step: Preserve the email and follow instructions from the security team.

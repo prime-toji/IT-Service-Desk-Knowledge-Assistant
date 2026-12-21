@@ -1,0 +1,16 @@
+Title: Service Desk Escalation Policy
+Updated: 2026-11-10
+Topic: escalation
+
+Section: Open a routine support ticket
+Intent: escalation
+
+Use the company help portal to open a ticket for an unresolved IT issue. Include a brief description, device type, error message, and steps you already tried. Leave out passwords, MFA codes, and confidential data.
+Next step: Submit the ticket through the company help portal.
+
+Section: Suspected compromise or widespread outage
+Topic: security incident
+Intent: security
+
+Contact the security or IT hotline immediately for a suspected account compromise or widespread outage.
+Next step: Report the incident without sharing passwords or MFA codes.
